@@ -1,8 +1,8 @@
 import { useState } from "react";
 import axios from "axios";
 import type { WeatherData } from "@/interfaces/Weather";
+export const API_KEY = import.meta.env.VITE_WEATHER_API_KEY;
 
-const API_KEY = "98d62e9e8de145a094a132910252608";
 const BASE_URL = "http://api.weatherapi.com/v1";
 
 const useWeather = () => {
@@ -19,7 +19,8 @@ const useWeather = () => {
     setLoading(true);
     setError(null);
     setCity(cityName);
-
+    console.log(API_KEY);
+    
     try {
       const response = await axios.get<WeatherData>(
         `${BASE_URL}/current.json?key=${API_KEY}&q=${encodeURIComponent(

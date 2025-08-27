@@ -1,13 +1,13 @@
-import useWeather from "../hooks/useWeather";
+import useWeather from "../hooks/useWeather/useWeather";
 import { Card, CardContent } from "@/components/ui/card";
-import Header from "@/components/Header";
-import SearchForm from "@/components/SearchForm";
-import HelpCard from "@/components/HelpCard";
-import ErrorModal from "@/components/ErrorModal";
-import WeatherItem from "@/components/WeatherItem";
-import HomeCardheader from "@/components/HomeCardheader";
-import WeatherRegion from "@/components/WeatherRegion";
-import WeatherIcon from "@/components/WeatherIcon";
+import Header from "@/components/Header/Header";
+import SearchForm from "@/components/SearchForm/SearchForm";
+import HelpCard from "@/components/HelpCard/HelpCard";
+import ErrorModal from "@/components/ErrorModal/ErrorModal";
+import WeatherItem from "@/components/WeatherItem/WeatherItem";
+import HomeCardheader from "@/components/HomeCardheader/HomeCardheader";
+import WeatherRegion from "@/components/WeatherRegion/WeatherRegion";
+import WeatherIcon from "@/components/WeatherIcon/WeatherIcon";
 
 const HomeScreen = () => {
   const { error, loading, searchByCity, weatherData, cleanError } =

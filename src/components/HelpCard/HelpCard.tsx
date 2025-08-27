@@ -1,6 +1,6 @@
 import type { FC } from "react";
-import CustomIcon from "./CustomIcon";
-import { Card, CardContent } from "./ui/card";
+import CustomIcon from "../CustomIcon/CustomIcon";
+import { Card, CardContent } from "../ui/card";
 
 interface HelpCardProps {
   title: string;

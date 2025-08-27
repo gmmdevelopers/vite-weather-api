@@ -1,5 +1,5 @@
 import type { FC } from "react";
-import { CardDescription, CardHeader, CardTitle } from "./ui/card";
+import { CardDescription, CardHeader, CardTitle } from "../ui/card";
 
 interface HomeCardheaderProps {
   title: string;

@@ -1,5 +1,5 @@
 import type { FC } from "react";
-import CustomIcon from "./CustomIcon";
+import CustomIcon from "../CustomIcon/CustomIcon";
 
 interface WeatherItemProps {
   item: string;
